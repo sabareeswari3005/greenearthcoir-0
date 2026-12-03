@@ -1,0 +1,910 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth overflow-x-hidden">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Green Earth Coir | Premium Low-EC Coco Peat & Coir Substrates — Pollachi, India</title>
+  <meta name="description" content="Green Earth Coir is a leading coir export company in Pollachi, India, supplying export-grade Low-EC 5kg coco peat blocks (70% pith, 30% short fiber), grow bags, and eco-friendly coconut fiber substrates." />
+
+  <!-- Google Fonts: Outfit (Headings) & Inter (Body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            forest: {
+              DEFAULT: '#1B4332',
+              light: '#2D6A4F',
+              dark: '#081C15',
+            },
+            coconut: {
+              DEFAULT: '#5C3D2E',
+              light: '#8B5E3C',
+              dark: '#3D261C',
+            },
+            amberEarth: {
+              DEFAULT: '#D4A373',
+              light: '#E9C496',
+              dark: '#B07D4F',
+            },
+            cream: {
+              DEFAULT: '#FAF8F5',
+              dark: '#F0ECE1',
+            },
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            heading: ['Outfit', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <!-- Custom Styles for Smooth Animations & Glassmorphism -->
+  <style>
+    body {
+      background-color: #FAF8F5;
+      color: #1F2937;
+      font-family: 'Inter', sans-serif;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      font-family: 'Outfit', sans-serif;
+    }
+    /* Reveal animation on scroll */
+    .reveal {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1), transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .reveal.active {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    /* Smooth mobile menu slide-down */
+    #mobile-menu {
+      transition: max-height 0.35s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.25s ease;
+      max-height: 0;
+      opacity: 0;
+      overflow: hidden;
+    }
+    #mobile-menu.open {
+      max-height: 500px;
+      opacity: 1;
+    }
+    /* Custom scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #FAF8F5;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #1B4332;
+      border-radius: 4px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #2D6A4F;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-forest selection:text-white overflow-x-hidden">
+
+  <!-- ==================== STICKY NAVIGATION BAR ==================== -->
+  <header id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 bg-cream/90 backdrop-blur-md border-b border-forest/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        
+        <!-- Custom Brand Logo (Inline SVG + Typography) -->
+        <a href="#home" class="flex items-center gap-2.5 sm:gap-3 group focus:outline-none min-h-[44px]">
+          <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-xl bg-forest/5 border border-forest/15 flex items-center justify-center p-1.5 group-hover:scale-105 transition-transform duration-300 shrink-0">
+            <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-full">
+              <!-- Outer Earth Circle -->
+              <circle cx="32" cy="32" r="28" stroke="#1B4332" stroke-width="3" stroke-dasharray="140 25" stroke-linecap="round"/>
+              <!-- Coconut Husk Base -->
+              <path d="M16 36C16 44.8366 23.1634 52 32 52C40.8366 52 48 44.8366 48 36C48 31 44 27 32 27C20 27 16 31 16 36Z" fill="#5C3D2E"/>
+              <!-- Inner Coconut Texture -->
+              <path d="M22 38C24 43 28 46 32 46C36 46 40 43 42 38" stroke="#D4A373" stroke-width="2.5" stroke-linecap="round"/>
+              <!-- Sprouting Leaf -->
+              <path d="M32 27C32 18 39 12 47 13C46 21 40 27 32 27Z" fill="#1B4332"/>
+              <path d="M32 27C32 20 26 15 19 16C20 23 25 27 32 27Z" fill="#2D6A4F"/>
+            </svg>
+          </div>
+          <div>
+            <span class="block font-heading font-bold text-lg sm:text-xl tracking-tight text-forest leading-none">Green Earth Coir</span>
+            <span class="block text-[10px] sm:text-[11px] font-medium tracking-widest uppercase text-coconut mt-0.5">Pollachi • India</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden lg:flex items-center gap-7">
+          <a href="#home" class="text-sm font-medium text-gray-700 hover:text-forest transition-colors">Home</a>
+          <a href="#about" class="text-sm font-medium text-gray-700 hover:text-forest transition-colors">About Us</a>
+          <a href="#products" class="text-sm font-medium text-gray-700 hover:text-forest transition-colors">Our Products</a>
+          <a href="#manufacturing" class="text-sm font-medium text-gray-700 hover:text-forest transition-colors">Manufacturing</a>
+          <a href="#why-us" class="text-sm font-medium text-gray-700 hover:text-forest transition-colors">Why Choose Us</a>
+          <a href="#gallery" class="text-sm font-medium text-gray-700 hover:text-forest transition-colors">Gallery</a>
+          <a href="#contact" class="px-5 py-2.5 rounded-xl bg-forest text-white text-sm font-semibold hover:bg-forest-light shadow-md shadow-forest/20 transition-all hover:-translate-y-0.5">
+            Request Quote
+          </a>
+        </nav>
+
+        <!-- Mobile Menu Button -->
+        <button id="mobile-menu-btn" aria-label="Toggle Menu" aria-expanded="false" class="lg:hidden min-w-[44px] min-h-[44px] flex items-center justify-center rounded-xl text-forest hover:bg-forest/10 active:bg-forest/15 transition-colors focus:outline-none">
+          <svg id="menu-icon-open" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+          <svg id="menu-icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Menu -->
+    <div id="mobile-menu" class="lg:hidden bg-cream border-t border-forest/10 px-4 shadow-xl">
+      <div class="py-4 space-y-2">
+        <a href="#home" class="mobile-link flex items-center min-h-[44px] px-4 py-2.5 rounded-xl text-base font-medium text-gray-800 hover:bg-forest/10 hover:text-forest active:bg-forest/15">Home</a>
+        <a href="#about" class="mobile-link flex items-center min-h-[44px] px-4 py-2.5 rounded-xl text-base font-medium text-gray-800 hover:bg-forest/10 hover:text-forest active:bg-forest/15">About Us</a>
+        <a href="#products" class="mobile-link flex items-center min-h-[44px] px-4 py-2.5 rounded-xl text-base font-medium text-gray-800 hover:bg-forest/10 hover:text-forest active:bg-forest/15">Our Products</a>
+        <a href="#manufacturing" class="mobile-link flex items-center min-h-[44px] px-4 py-2.5 rounded-xl text-base font-medium text-gray-800 hover:bg-forest/10 hover:text-forest active:bg-forest/15">Manufacturing</a>
+        <a href="#why-us" class="mobile-link flex items-center min-h-[44px] px-4 py-2.5 rounded-xl text-base font-medium text-gray-800 hover:bg-forest/10 hover:text-forest active:bg-forest/15">Why Choose Us</a>
+        <a href="#gallery" class="mobile-link flex items-center min-h-[44px] px-4 py-2.5 rounded-xl text-base font-medium text-gray-800 hover:bg-forest/10 hover:text-forest active:bg-forest/15">Gallery</a>
+        <a href="#contact" class="mobile-link flex items-center justify-center min-h-[48px] px-4 py-3 rounded-xl text-base font-semibold bg-forest text-white text-center shadow-md active:scale-[0.99] transition-transform">Request Export Quote</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== 1. HOME / HERO SECTION ==================== -->
+  <section id="home" class="relative pt-28 pb-20 lg:pt-36 lg:pb-28 overflow-hidden">
+    <!-- Subtle Organic Background Blobs -->
+    <div class="absolute top-0 right-0 -translate-y-12 translate-x-1/4 w-[600px] h-[600px] rounded-full bg-amberEarth/15 blur-3xl pointer-events-none"></div>
+    <div class="absolute bottom-0 left-0 translate-y-1/4 -translate-x-1/4 w-[500px] h-[500px] rounded-full bg-forest/10 blur-3xl pointer-events-none"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="grid lg:grid-cols-12 gap-12 lg:gap-10 items-center">
+        
+        <!-- Hero Text Content -->
+        <div class="lg:col-span-7 space-y-7">
+          <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-forest/10 border border-forest/20 text-forest text-xs sm:text-sm font-semibold tracking-wide">
+            <span class="w-2 h-2 rounded-full bg-forest animate-pulse"></span>
+            Trusted Coir Exporter from Pollachi, India
+          </div>
+
+          <h1 class="font-heading text-[clamp(2rem,5vw,3.75rem)] font-extrabold text-gray-900 leading-[1.12] tracking-tight">
+            Sustainable <span class="text-forest">Coco Peat</span> &amp; Natural Fiber Substrates for Global Agriculture
+          </h1>
+
+          <p class="text-base sm:text-lg text-gray-600 leading-relaxed max-w-2xl">
+            Green Earth Coir specializes in manufacturing and exporting export-grade <strong class="text-coconut font-semibold">Low-EC 5kg coco peat blocks (70% pith, 30% short fiber)</strong>. Triple-washed, sun-dried, and compressed for maximum expansion—delivering optimal root aeration and moisture control for commercial farming, potting mixes, and hydroponics.
+          </p>
+
+          <!-- Primary CTAs -->
+          <div class="flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center gap-3.5 sm:gap-4 pt-2">
+            <a href="#products" class="min-h-[48px] px-7 py-3.5 rounded-xl bg-forest text-white font-semibold text-base hover:bg-forest-light shadow-lg shadow-forest/25 transition-all hover:-translate-y-0.5 flex items-center justify-center gap-2">
+              Explore Products
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+            </a>
+            <a href="#contact" class="min-h-[48px] px-7 py-3.5 rounded-xl bg-white border-2 border-coconut/25 text-coconut font-semibold text-base hover:border-coconut hover:bg-coconut/5 transition-all flex items-center justify-center">
+              Request Export Quote
+            </a>
+          </div>
+
+          <!-- Key Export Stats Bar -->
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 pt-6 border-t border-gray-200/80">
+            <div class="p-3 rounded-xl bg-white/70 border border-gray-100 shadow-sm">
+              <p class="font-heading text-xl sm:text-2xl font-bold text-forest">&lt; 0.5 mS/cm</p>
+              <p class="text-xs text-gray-500 font-medium mt-0.5">Low-EC Grade</p>
+            </div>
+            <div class="p-3 rounded-xl bg-white/70 border border-gray-100 shadow-sm">
+              <p class="font-heading text-xl sm:text-2xl font-bold text-coconut">70% / 30%</p>
+              <p class="text-xs text-gray-500 font-medium mt-0.5">Pith &amp; Short Fiber</p>
+            </div>
+            <div class="p-3 rounded-xl bg-white/70 border border-gray-100 shadow-sm">
+              <p class="font-heading text-xl sm:text-2xl font-bold text-forest">Triple-Washed</p>
+              <p class="text-xs text-gray-500 font-medium mt-0.5">Sun-Dried Purity</p>
+            </div>
+            <div class="p-3 rounded-xl bg-white/70 border border-gray-100 shadow-sm">
+              <p class="font-heading text-xl sm:text-2xl font-bold text-coconut">5kg Blocks</p>
+              <p class="text-xs text-gray-500 font-medium mt-0.5">Max Expansion</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Visual Showcase -->
+        <div class="lg:col-span-5 relative">
+          <div class="relative rounded-3xl overflow-hidden shadow-2xl border-4 border-white aspect-[4/5] sm:aspect-[4/3] lg:aspect-[4/5]">
+            <img 
+              src="https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?auto=format&fit=crop&w=1000&q=80" 
+              alt="Lush greenhouse cultivation using sustainable coco peat substrates" 
+              class="w-full h-full object-cover"
+              onerror="this.src='https://placehold.co/800x1000/1B4332/FAF8F5?text=Green+Earth+Coir'"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-forest-dark/80 via-transparent to-transparent"></div>
+            <div class="absolute bottom-6 left-6 right-6 p-5 rounded-2xl bg-white/95 backdrop-blur-md shadow-lg border border-white/40">
+              <div class="flex items-center justify-between gap-4">
+                <div>
+                  <span class="text-[11px] font-bold uppercase tracking-wider text-amberEarth-dark">Flagship Export</span>
+                  <h3 class="font-heading font-bold text-lg text-gray-900">Low-EC 5kg Coco Peat Block</h3>
+                  <p class="text-xs text-gray-600 mt-0.5">70% Pith • 30% Short Fiber • 100% Eco-Friendly</p>
+                </div>
+                <a href="#products" class="shrink-0 w-11 h-11 rounded-xl bg-forest text-white flex items-center justify-center hover:bg-forest-light transition-colors" aria-label="View Flagship Product">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 2. ABOUT US SECTION ==================== -->
+  <section id="about" class="py-20 lg:py-28 bg-white border-y border-gray-100">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center reveal">
+        
+        <!-- About Image Grid -->
+        <div class="grid grid-cols-2 gap-4">
+          <div class="space-y-4">
+            <img 
+              src="https://images.unsplash.com/photo-1591857177580-dc82b9ac4e1e?auto=format&fit=crop&w=700&q=80" 
+              alt="Rich organic coconut coir substrate" 
+              loading="lazy"
+              class="rounded-2xl w-full h-56 object-cover shadow-md"
+              onerror="this.src='https://placehold.co/600x450/5C3D2E/FAF8F5?text=Coir+Substrate'"
+            />
+            <div class="p-6 rounded-2xl bg-forest text-white shadow-lg">
+              <p class="font-heading text-3xl font-bold text-amberEarth">100%</p>
+              <p class="text-sm font-medium text-cream/90 mt-1">Natural, Biodegradable &amp; Renewable Coconut Fiber</p>
+            </div>
+          </div>
+          <div class="space-y-4 pt-8">
+            <div class="p-6 rounded-2xl bg-cream border border-amberEarth/30 shadow-sm">
+              <p class="font-heading text-xl font-bold text-coconut">Pollachi, India</p>
+              <p class="text-sm text-gray-600 mt-1">Sourced from the heartland of India's finest coconut groves.</p>
+            </div>
+            <img 
+              src="https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?auto=format&fit=crop&w=700&q=80" 
+              alt="Healthy plant roots in eco-friendly growing medium" 
+              loading="lazy"
+              class="rounded-2xl w-full h-56 object-cover shadow-md"
+              onerror="this.src='https://placehold.co/600x450/2D6A4F/FAF8F5?text=Eco+Farming'"
+            />
+          </div>
+        </div>
+
+        <!-- About Content -->
+        <div class="space-y-6">
+          <span class="inline-block text-xs font-bold uppercase tracking-widest text-coconut bg-amberEarth/20 px-3.5 py-1.5 rounded-full">About Green Earth Coir</span>
+          <h2 class="font-heading text-3xl sm:text-4xl font-bold text-gray-900 leading-tight">
+            Rooted in Sustainability. Engineered for Global Growers.
+          </h2>
+          <p class="text-gray-600 leading-relaxed">
+            Located in <strong>Pollachi, Tamil Nadu, India</strong>, Green Earth Coir is a trusted exporter of high-quality, sustainable coir products. We transform natural coconut husks into premium horticultural growing media that replace non-renewable peat moss.
+          </p>
+          <p class="text-gray-600 leading-relaxed">
+            Our flagship <strong>Low-EC 5kg coco peat blocks</strong> feature a carefully balanced <strong>70% pith and 30% short fiber</strong> blend. Every batch is triple-washed to reduce electrical conductivity, naturally sun-dried, and hydraulically compressed for maximum expansion—ensuring superior root aeration, drainage, and moisture retention across international markets.
+          </p>
+
+          <div class="grid sm:grid-cols-2 gap-4 pt-2">
+            <div class="flex items-start gap-3">
+              <div class="w-9 h-9 rounded-lg bg-forest/10 text-forest flex items-center justify-center shrink-0 mt-0.5">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+              </div>
+              <div>
+                <h4 class="font-heading font-semibold text-gray-900">International Standards</h4>
+                <p class="text-xs text-gray-500 mt-0.5">Consistent Low-EC &amp; balanced pH for commercial nurseries.</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-3">
+              <div class="w-9 h-9 rounded-lg bg-forest/10 text-forest flex items-center justify-center shrink-0 mt-0.5">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+              </div>
+              <div>
+                <h4 class="font-heading font-semibold text-gray-900">Eco-Conscious Export</h4>
+                <p class="text-xs text-gray-500 mt-0.5">Zero-waste coconut processing &amp; container-ready packaging.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 3. OUR PRODUCTS SECTION ==================== -->
+  <section id="products" class="py-20 lg:py-28 bg-cream">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <!-- Section Header -->
+      <div class="text-center max-w-3xl mx-auto mb-14 reveal">
+        <span class="inline-block text-xs font-bold uppercase tracking-widest text-forest bg-forest/10 px-3.5 py-1.5 rounded-full mb-3">Our Product Range</span>
+        <h2 class="font-heading text-3xl sm:text-4xl font-bold text-gray-900">Export-Grade Coir Substrates</h2>
+        <p class="text-gray-600 mt-3 text-base sm:text-lg">
+          Crafted for commercial farming, potting mixes, and hydroponics. Click any product to view detailed export specifications.
+        </p>
+      </div>
+
+      <!-- Products Grid -->
+      <div id="products-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8 reveal">
+        <!-- Product cards are dynamically rendered via JS for clean data management & modal binding -->
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==================== 4. MANUFACTURING PROCESS SECTION ==================== -->
+  <section id="manufacturing" class="py-20 lg:py-28 bg-forest text-white relative overflow-hidden">
+    <div class="absolute inset-0 opacity-10 pointer-events-none" style="background-image: radial-gradient(#D4A373 1px, transparent 1px); background-size: 28px 28px;"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="text-center max-w-3xl mx-auto mb-16 reveal">
+        <span class="inline-block text-xs font-bold uppercase tracking-widest text-amberEarth bg-white/10 px-3.5 py-1.5 rounded-full mb-3">How We Make It</span>
+        <h2 class="font-heading text-3xl sm:text-4xl font-bold text-white">Our 5-Step Manufacturing Process</h2>
+        <p class="text-cream/80 mt-3 text-base sm:text-lg">
+          From Pollachi's coconut groves to international ports—every step is monitored for purity, low EC, and maximum expansion.
+        </p>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-5 gap-6 reveal">
+        <!-- Step 1 -->
+        <div class="p-6 rounded-2xl bg-white/10 backdrop-blur-sm border border-white/15 hover:bg-white/15 transition-all">
+          <div class="w-11 h-11 rounded-xl bg-amberEarth text-forest-dark font-heading font-bold text-lg flex items-center justify-center mb-4">01</div>
+          <h3 class="font-heading font-bold text-lg text-white mb-2">Raw Husk Selection</h3>
+          <p class="text-sm text-cream/80 leading-relaxed">Careful sourcing of mature, aged coconut husks from Pollachi farms for optimal fiber strength.</p>
+        </div>
+
+        <!-- Step 2 -->
+        <div class="p-6 rounded-2xl bg-white/10 backdrop-blur-sm border border-white/15 hover:bg-white/15 transition-all">
+          <div class="w-11 h-11 rounded-xl bg-amberEarth text-forest-dark font-heading font-bold text-lg flex items-center justify-center mb-4">02</div>
+          <h3 class="font-heading font-bold text-lg text-white mb-2">Triple-Washing</h3>
+          <p class="text-sm text-cream/80 leading-relaxed">Thorough freshwater washing removes excess salts, achieving export-grade Low-EC (&lt; 0.5 mS/cm).</p>
+        </div>
+
+        <!-- Step 3 -->
+        <div class="p-6 rounded-2xl bg-white/10 backdrop-blur-sm border border-white/15 hover:bg-white/15 transition-all">
+          <div class="w-11 h-11 rounded-xl bg-amberEarth text-forest-dark font-heading font-bold text-lg flex items-center justify-center mb-4">03</div>
+          <h3 class="font-heading font-bold text-lg text-white mb-2">Natural Sun-Drying</h3>
+          <p class="text-sm text-cream/80 leading-relaxed">Spread on clean concrete drying yards under natural sunlight to preserve organic microbial balance.</p>
+        </div>
+
+        <!-- Step 4 -->
+        <div class="p-6 rounded-2xl bg-white/10 backdrop-blur-sm border border-white/15 hover:bg-white/15 transition-all">
+          <div class="w-11 h-11 rounded-xl bg-amberEarth text-forest-dark font-heading font-bold text-lg flex items-center justify-center mb-4">04</div>
+          <h3 class="font-heading font-bold text-lg text-white mb-2">70/30 Blending</h3>
+          <p class="text-sm text-cream/80 leading-relaxed">Precision screening and blending of 70% fine coco pith with 30% short fiber for ideal aeration.</p>
+        </div>
+
+        <!-- Step 5 -->
+        <div class="p-6 rounded-2xl bg-white/10 backdrop-blur-sm border border-white/15 hover:bg-white/15 transition-all sm:col-span-2 lg:col-span-1">
+          <div class="w-11 h-11 rounded-xl bg-amberEarth text-forest-dark font-heading font-bold text-lg flex items-center justify-center mb-4">05</div>
+          <h3 class="font-heading font-bold text-lg text-white mb-2">Compression &amp; Export</h3>
+          <p class="text-sm text-cream/80 leading-relaxed">High-pressure hydraulic compression into 5kg blocks, palletized and shrink-wrapped for global shipping.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 5. WHY CHOOSE US SECTION ==================== -->
+  <section id="why-us" class="py-20 lg:py-28 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-14 reveal">
+        <span class="inline-block text-xs font-bold uppercase tracking-widest text-coconut bg-amberEarth/20 px-3.5 py-1.5 rounded-full mb-3">Why Green Earth Coir</span>
+        <h2 class="font-heading text-3xl sm:text-4xl font-bold text-gray-900">Built for Commercial Reliability</h2>
+        <p class="text-gray-600 mt-3 text-base sm:text-lg">
+          International growers and substrate blenders trust us for consistent quality, clean processing, and dependable export logistics.
+        </p>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-7 reveal">
+        <!-- Card 1 -->
+        <div class="p-7 rounded-2xl bg-cream border border-gray-100 hover:border-forest/30 hover:shadow-lg transition-all group">
+          <div class="w-12 h-12 rounded-xl bg-forest/10 text-forest flex items-center justify-center mb-5 group-hover:bg-forest group-hover:text-white transition-colors">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+          </div>
+          <h3 class="font-heading font-bold text-xl text-gray-900 mb-2">Guaranteed Low-EC</h3>
+          <p class="text-sm text-gray-600 leading-relaxed">Triple-washed to maintain EC below 0.5 mS/cm, making our coco peat immediately safe for sensitive seedlings and hydroponics.</p>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="p-7 rounded-2xl bg-cream border border-gray-100 hover:border-forest/30 hover:shadow-lg transition-all group">
+          <div class="w-12 h-12 rounded-xl bg-forest/10 text-forest flex items-center justify-center mb-5 group-hover:bg-forest group-hover:text-white transition-colors">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064"/></svg>
+          </div>
+          <h3 class="font-heading font-bold text-xl text-gray-900 mb-2">Optimal 70/30 Ratio</h3>
+          <p class="text-sm text-gray-600 leading-relaxed">70% pith holds essential moisture while 30% short fiber prevents compaction, ensuring superior root oxygenation.</p>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="p-7 rounded-2xl bg-cream border border-gray-100 hover:border-forest/30 hover:shadow-lg transition-all group">
+          <div class="w-12 h-12 rounded-xl bg-forest/10 text-forest flex items-center justify-center mb-5 group-hover:bg-forest group-hover:text-white transition-colors">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"/></svg>
+          </div>
+          <h3 class="font-heading font-bold text-xl text-gray-900 mb-2">100% Eco-Friendly</h3>
+          <p class="text-sm text-gray-600 leading-relaxed">A sustainable, renewable alternative to peat moss. Completely biodegradable and free from weeds or soil pathogens.</p>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="p-7 rounded-2xl bg-cream border border-gray-100 hover:border-forest/30 hover:shadow-lg transition-all group">
+          <div class="w-12 h-12 rounded-xl bg-forest/10 text-forest flex items-center justify-center mb-5 group-hover:bg-forest group-hover:text-white transition-colors">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"/></svg>
+          </div>
+          <h3 class="font-heading font-bold text-xl text-gray-900 mb-2">Maximum Expansion</h3>
+          <p class="text-sm text-gray-600 leading-relaxed">High-density 5kg compression expands to 70–75 liters per block, optimizing container space and freight efficiency.</p>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="p-7 rounded-2xl bg-cream border border-gray-100 hover:border-forest/30 hover:shadow-lg transition-all group">
+          <div class="w-12 h-12 rounded-xl bg-forest/10 text-forest flex items-center justify-center mb-5 group-hover:bg-forest group-hover:text-white transition-colors">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"/></svg>
+          </div>
+          <h3 class="font-heading font-bold text-xl text-gray-900 mb-2">Strict Quality Control</h3>
+          <p class="text-sm text-gray-600 leading-relaxed">Every batch undergoes moisture, EC, pH, and sand-content testing before hydraulic compression and dispatch.</p>
+        </div>
+
+        <!-- Card 6 -->
+        <div class="p-7 rounded-2xl bg-cream border border-gray-100 hover:border-forest/30 hover:shadow-lg transition-all group">
+          <div class="w-12 h-12 rounded-xl bg-forest/10 text-forest flex items-center justify-center mb-5 group-hover:bg-forest group-hover:text-white transition-colors">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8"/></svg>
+          </div>
+          <h3 class="font-heading font-bold text-xl text-gray-900 mb-2">Global Export Readiness</h3>
+          <p class="text-sm text-gray-600 leading-relaxed">Custom palletization, phytosanitary documentation, and reliable port-to-port logistics from Pollachi, India.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 6. GALLERY SECTION ==================== -->
+  <section id="gallery" class="py-20 lg:py-28 bg-cream border-t border-gray-200/70">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12 reveal">
+        <div>
+          <span class="inline-block text-xs font-bold uppercase tracking-widest text-forest bg-forest/10 px-3.5 py-1.5 rounded-full mb-3">Visual Showcase</span>
+          <h2 class="font-heading text-3xl sm:text-4xl font-bold text-gray-900">Products &amp; Applications Gallery</h2>
+        </div>
+
+        <!-- Filter Buttons -->
+        <div class="flex flex-wrap gap-2" id="gallery-filters">
+          <button data-filter="all" class="gallery-filter-btn active min-h-[44px] px-4 py-2 rounded-xl text-sm font-semibold bg-forest text-white transition-all">All</button>
+          <button data-filter="products" class="gallery-filter-btn min-h-[44px] px-4 py-2 rounded-xl text-sm font-semibold bg-white text-gray-700 hover:bg-forest/10 transition-all">Products</button>
+          <button data-filter="manufacturing" class="gallery-filter-btn min-h-[44px] px-4 py-2 rounded-xl text-sm font-semibold bg-white text-gray-700 hover:bg-forest/10 transition-all">Manufacturing</button>
+          <button data-filter="applications" class="gallery-filter-btn min-h-[44px] px-4 py-2 rounded-xl text-sm font-semibold bg-white text-gray-700 hover:bg-forest/10 transition-all">Applications</button>
+        </div>
+      </div>
+
+      <!-- Gallery Grid -->
+      <div id="gallery-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 reveal">
+        <!-- Dynamically populated via JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 7. CONTACT US SECTION ==================== -->
+  <section id="contact" class="py-20 lg:py-28 bg-white border-t border-gray-100">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-12 items-start reveal">
+        
+        <!-- Direct Contact Info -->
+        <div class="lg:col-span-5 space-y-6">
+          <span class="inline-block text-xs font-bold uppercase tracking-widest text-coconut bg-amberEarth/20 px-3.5 py-1.5 rounded-full">Get In Touch</span>
+          <h2 class="font-heading text-3xl sm:text-4xl font-bold text-gray-900">Request an Export Quote</h2>
+          <p class="text-gray-600 leading-relaxed">
+            Looking for a reliable supplier of Low-EC 5kg coco peat blocks or custom coir substrates? Send us your requirements and our export team will respond promptly.
+          </p>
+
+          <div class="space-y-4 pt-2">
+            <div class="p-5 rounded-2xl bg-cream border border-gray-100 flex items-start gap-4">
+              <div class="w-11 h-11 rounded-xl bg-forest text-white flex items-center justify-center shrink-0">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+              </div>
+              <div>
+                <p class="text-xs font-bold uppercase tracking-wider text-gray-500">Business Inquiries</p>
+                <a href="mailto:greenearthcoir@gmail.com" class="font-heading font-semibold text-lg text-forest hover:underline break-all">greenearthcoir@gmail.com</a>
+              </div>
+            </div>
+
+            <div class="p-5 rounded-2xl bg-cream border border-gray-100 flex items-start gap-4">
+              <div class="w-11 h-11 rounded-xl bg-coconut text-white flex items-center justify-center shrink-0">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+              </div>
+              <div>
+                <p class="text-xs font-bold uppercase tracking-wider text-gray-500">Manufacturing &amp; Export Hub</p>
+                <p class="font-heading font-semibold text-lg text-gray-900">Pollachi, Tamil Nadu, India</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Business Enquiry Form -->
+        <div class="lg:col-span-7">
+          <form id="contact-form" class="p-7 sm:p-9 rounded-3xl bg-cream border border-gray-200/80 shadow-sm space-y-5" novalidate>
+            <div class="grid sm:grid-cols-2 gap-5">
+              <div>
+                <label for="name" class="block text-sm font-semibold text-gray-800 mb-1.5">Full Name *</label>
+                <input type="text" id="name" name="name" required autocomplete="name" placeholder="John Doe" class="w-full min-h-[48px] px-4 py-3 rounded-xl bg-white border border-gray-200 focus:border-forest focus:ring-2 focus:ring-forest/20 outline-none transition-all text-base sm:text-sm" />
+              </div>
+              <div>
+                <label for="company" class="block text-sm font-semibold text-gray-800 mb-1.5">Company Name</label>
+                <input type="text" id="company" name="company" autocomplete="organization" placeholder="AgriGlobal Imports" class="w-full min-h-[48px] px-4 py-3 rounded-xl bg-white border border-gray-200 focus:border-forest focus:ring-2 focus:ring-forest/20 outline-none transition-all text-base sm:text-sm" />
+              </div>
+            </div>
+
+            <div class="grid sm:grid-cols-2 gap-5">
+              <div>
+                <label for="email" class="block text-sm font-semibold text-gray-800 mb-1.5">Business Email *</label>
+                <input type="email" id="email" name="email" required autocomplete="email" inputmode="email" placeholder="you@company.com" class="w-full min-h-[48px] px-4 py-3 rounded-xl bg-white border border-gray-200 focus:border-forest focus:ring-2 focus:ring-forest/20 outline-none transition-all text-base sm:text-sm" />
+              </div>
+              <div>
+                <label for="product" class="block text-sm font-semibold text-gray-800 mb-1.5">Product Interest</label>
+                <select id="product" name="product" class="w-full min-h-[48px] px-4 py-3 rounded-xl bg-white border border-gray-200 focus:border-forest focus:ring-2 focus:ring-forest/20 outline-none transition-all text-base sm:text-sm">
+                  <option value="Low-EC 5kg Coco Peat Blocks">Low-EC 5kg Coco Peat Blocks (70/30)</option>
+                  <option value="Coco Peat Grow Bags">Coco Peat Grow Bags</option>
+                  <option value="Coco Peat Briquettes (650g)">Coco Peat Briquettes (650g)</option>
+                  <option value="Bagged Coco Substrate">Bagged Coco Substrate</option>
+                  <option value="Coco Peat Discs">Coco Peat Discs</option>
+                  <option value="Custom Export Order">Custom Export Order</option>
+                </select>
+              </div>
+            </div>
+
+            <div>
+              <label for="message" class="block text-sm font-semibold text-gray-800 mb-1.5">Inquiry Details / Container Volume *</label>
+              <textarea id="message" name="message" rows="4" required placeholder="Please share your destination port, required volume, and specifications..." class="w-full px-4 py-3 rounded-xl bg-white border border-gray-200 focus:border-forest focus:ring-2 focus:ring-forest/20 outline-none transition-all text-sm resize-none"></textarea>
+            </div>
+
+            <!-- Inline Form Feedback Message -->
+            <div id="form-feedback" class="hidden p-4 rounded-xl text-sm font-medium"></div>
+
+            <button type="submit" class="w-full sm:w-auto min-h-[48px] px-8 py-3.5 rounded-xl bg-forest text-white font-semibold text-base hover:bg-forest-light shadow-lg shadow-forest/20 transition-all hover:-translate-y-0.5">
+              Send Business Inquiry
+            </button>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="bg-forest-dark text-cream/80 py-14 border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-10 pb-10 border-b border-white/10">
+        <div class="sm:col-span-2 space-y-4">
+          <div class="flex items-center gap-3">
+            <span class="font-heading font-bold text-2xl text-white">Green Earth Coir</span>
+          </div>
+          <p class="text-sm text-cream/70 max-w-md leading-relaxed">
+            Leading coir export company in Pollachi, India, supplying export-grade Low-EC 5kg coco peat blocks and eco-friendly coconut fiber substrates to international agricultural markets.
+          </p>
+        </div>
+
+        <div>
+          <h4 class="font-heading font-semibold text-white mb-4">Quick Links</h4>
+          <ul class="space-y-2.5 text-sm">
+            <li><a href="#home" class="hover:text-amberEarth transition-colors">Home</a></li>
+            <li><a href="#about" class="hover:text-amberEarth transition-colors">About Us</a></li>
+            <li><a href="#products" class="hover:text-amberEarth transition-colors">Our Products</a></li>
+            <li><a href="#manufacturing" class="hover:text-amberEarth transition-colors">Manufacturing</a></li>
+            <li><a href="#contact" class="hover:text-amberEarth transition-colors">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="font-heading font-semibold text-white mb-4">Export Contact</h4>
+          <ul class="space-y-2.5 text-sm">
+            <li>Pollachi, Tamil Nadu, India</li>
+            <li>
+              <a href="mailto:greenearthcoir@gmail.com" class="text-amberEarth hover:underline">greenearthcoir@gmail.com</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-cream/60">
+        <p>&copy; <span id="year"></span> Green Earth Coir. All rights reserved.</p>
+        <p>100% Sustainable &amp; Eco-Friendly Coconut Fiber Products</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== PRODUCT SPECIFICATIONS MODAL ==================== -->
+  <div id="product-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/60 backdrop-blur-sm">
+    <div class="bg-white rounded-3xl max-w-xl w-full overflow-hidden shadow-2xl transform transition-all">
+      <div class="relative h-52">
+        <img id="modal-img" src="" alt="" class="w-full h-full object-cover" />
+        <button id="close-product-modal" aria-label="Close modal" class="absolute top-4 right-4 w-11 h-11 rounded-full bg-black/55 text-white flex items-center justify-center hover:bg-black/75 transition-colors">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+      </div>
+      <div class="p-6 sm:p-8 space-y-4">
+        <span id="modal-badge" class="inline-block text-xs font-bold uppercase tracking-wider text-forest bg-forest/10 px-3 py-1 rounded-full"></span>
+        <h3 id="modal-title" class="font-heading text-2xl font-bold text-gray-900"></h3>
+        <p id="modal-desc" class="text-sm text-gray-600 leading-relaxed"></p>
+        <div class="bg-cream rounded-2xl p-4 space-y-2 border border-gray-100">
+          <h4 class="font-heading font-semibold text-sm text-gray-900">Technical Specifications</h4>
+          <ul id="modal-specs" class="text-xs sm:text-sm text-gray-700 space-y-1.5"></ul>
+        </div>
+        <div class="pt-2 flex justify-end gap-3">
+          <button id="modal-inquire-btn" class="w-full sm:w-auto min-h-[48px] px-6 py-3 rounded-xl bg-forest text-white text-sm font-semibold hover:bg-forest-light transition-colors">
+            Request Quote for This Product
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== GALLERY LIGHTBOX MODAL ==================== -->
+  <div id="lightbox-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/85 backdrop-blur-sm">
+    <button id="close-lightbox" aria-label="Close lightbox" class="absolute top-5 right-5 w-11 h-11 rounded-full bg-white/15 text-white flex items-center justify-center hover:bg-white/25 transition-colors">
+      <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+    </button>
+    <div class="max-w-4xl w-full text-center space-y-3">
+      <img id="lightbox-img" src="" alt="" class="max-h-[80vh] mx-auto rounded-2xl shadow-2xl object-contain" />
+      <p id="lightbox-caption" class="text-white font-medium text-sm sm:text-base"></p>
+    </div>
+  </div>
+
+  <!-- ==================== JAVASCRIPT INTERACTIVITY ==================== -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      // Set current year in footer
+      document.getElementById('year').textContent = new Date().getFullYear();
+
+      // 1. Mobile Menu Toggle
+      const mobileBtn = document.getElementById('mobile-menu-btn');
+      const mobileMenu = document.getElementById('mobile-menu');
+      const iconOpen = document.getElementById('menu-icon-open');
+      const iconClose = document.getElementById('menu-icon-close');
+      const mobileLinks = document.querySelectorAll('.mobile-link');
+
+      const toggleMenu = () => {
+        const isOpen = mobileMenu.classList.toggle('open');
+        mobileBtn.setAttribute('aria-expanded', isOpen);
+        iconOpen.classList.toggle('hidden', isOpen);
+        iconClose.classList.toggle('hidden', !isOpen);
+      };
+
+      mobileBtn.addEventListener('click', toggleMenu);
+      mobileLinks.forEach(link => link.addEventListener('click', () => {
+        if (mobileMenu.classList.contains('open')) toggleMenu();
+      }));
+
+      // 2. Scroll Reveal Animation using IntersectionObserver
+      const reveals = document.querySelectorAll('.reveal');
+      const revealObserver = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('active');
+            revealObserver.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12 });
+      reveals.forEach(el => revealObserver.observe(el));
+
+      // 3. Products Data & Dynamic Rendering
+      const products = [
+        {
+          id: '5kg-block',
+          badge: 'Flagship Export',
+          title: 'Low-EC 5kg Coco Peat Blocks',
+          shortDesc: '70% pith & 30% short fiber. Triple-washed, sun-dried, and compressed for maximum expansion.',
+          image: 'https://images.unsplash.com/photo-1591857177580-dc82b9ac4e1e?auto=format&fit=crop&w=800&q=80',
+          specs: [
+            'Blend Ratio: 70% Coco Pith / 30% Short Fiber',
+            'Electrical Conductivity (EC): < 0.5 mS/cm (Triple-Washed)',
+            'pH Level: 5.5 – 6.5',
+            'Block Weight: 5 kg (±3%)',
+            'Expansion Volume: 70 – 75 Liters per block',
+            'Applications: Commercial farming, potting mixes, hydroponics'
+          ]
+        },
+        {
+          id: 'grow-bags',
+          badge: 'Hydroponics',
+          title: 'Coco Peat Grow Bags',
+          shortDesc: 'UV-stabilized greenhouse slabs engineered for tomatoes, strawberries, cucumbers, and peppers.',
+          image: 'https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?auto=format&fit=crop&w=800&q=80',
+          specs: [
+            'Material: Low-EC Coco Peat & Husk Chips',
+            'Bag Sleeve: UV-treated co-extruded polythene',
+            'Drainage & Planting Holes: Customizable to grower specs',
+            'EC Level: < 0.5 mS/cm',
+            'Applications: Soilless greenhouse & hydroponic cultivation'
+          ]
+        },
+        {
+          id: 'briquettes',
+          badge: 'Retail & Nursery',
+          title: 'Coco Peat Briquettes (650g)',
+          shortDesc: 'Compact, easy-to-hydrate 650g blocks ideal for home gardening, nurseries, and retail.',
+          image: 'https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?auto=format&fit=crop&w=800&q=80',
+          specs: [
+            'Unit Weight: 650g (±5%)',
+            'Expansion Volume: 9 – 10 Liters',
+            'EC Level: < 0.5 mS/cm',
+            'Packaging: Shrink-wrapped or custom-printed sleeves',
+            'Applications: Retail garden centers, urban gardening'
+          ]
+        },
+        {
+          id: 'bagged-substrate',
+          badge: 'Ready-to-Use',
+          title: 'Bagged Coco Substrate',
+          shortDesc: 'Pre-expanded, buffered, and ready-to-use coco coir mixes packed for immediate planting.',
+          image: 'https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=800&q=80',
+          specs: [
+            'Form: Loose, pre-expanded & buffered',
+            'Bag Sizes: 50L, 70L, or custom bulk bags',
+            'Moisture Retention: High water-holding capacity',
+            'Applications: Commercial potting, landscaping, nurseries'
+          ]
+        },
+        {
+          id: 'coco-discs',
+          badge: 'Propagation',
+          title: 'Coco Peat Discs',
+          shortDesc: 'Precision-compressed discs designed for seed germination trays, pots, and plant propagation.',
+          image: 'https://images.unsplash.com/photo-1523348837708-15d4a09cfac2?auto=format&fit=crop&w=800&q=80',
+          specs: [
+            'Diameters: 30mm to 100mm available',
+            'EC Level: < 0.5 mS/cm',
+            '100% Biodegradable & Peat-Free',
+            'Applications: Seed starting, tissue culture hardening'
+          ]
+        }
+      ];
+
+      const productsGrid = document.getElementById('products-grid');
+      products.forEach(prod => {
+        const card = document.createElement('div');
+        card.className = 'bg-white rounded-3xl overflow-hidden border border-gray-100 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col group';
+        card.innerHTML = `
+          <div class="relative h-56 overflow-hidden">
+            <img src="${prod.image}" alt="${prod.title}" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" onerror="this.src='https://placehold.co/800x600/1B4332/FAF8F5?text=${encodeURIComponent(prod.title)}'" />
+            <span class="absolute top-4 left-4 px-3 py-1 rounded-full text-xs font-bold bg-white/95 text-forest shadow-sm">${prod.badge}</span>
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between space-y-4">
+            <div>
+              <h3 class="font-heading font-bold text-xl text-gray-900 mb-2">${prod.title}</h3>
+              <p class="text-sm text-gray-600 leading-relaxed">${prod.shortDesc}</p>
+            </div>
+            <button data-product-id="${prod.id}" class="view-specs-btn w-full min-h-[44px] py-3 rounded-xl bg-cream hover:bg-forest text-forest hover:text-white font-semibold text-sm border border-forest/15 transition-colors">
+              View Specifications
+            </button>
+          </div>
+        `;
+        productsGrid.appendChild(card);
+      });
+
+      // Product Modal Logic
+      const productModal = document.getElementById('product-modal');
+      const closeProductModal = document.getElementById('close-product-modal');
+      const modalInquireBtn = document.getElementById('modal-inquire-btn');
+      let activeProductTitle = '';
+
+      document.querySelectorAll('.view-specs-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const prod = products.find(p => p.id === btn.dataset.productId);
+          if (!prod) return;
+          activeProductTitle = prod.title;
+          document.getElementById('modal-img').src = prod.image;
+          document.getElementById('modal-badge').textContent = prod.badge;
+          document.getElementById('modal-title').textContent = prod.title;
+          document.getElementById('modal-desc').textContent = prod.shortDesc;
+          const specsList = document.getElementById('modal-specs');
+          specsList.innerHTML = prod.specs.map(s => `<li class="flex items-start gap-2"><span class="text-forest font-bold">•</span><span>${s}</span></li>`).join('');
+          productModal.classList.remove('hidden');
+          productModal.classList.add('flex');
+        });
+      });
+
+      const hideProductModal = () => {
+        productModal.classList.add('hidden');
+        productModal.classList.remove('flex');
+      };
+
+      closeProductModal.addEventListener('click', hideProductModal);
+      productModal.addEventListener('click', (e) => { if (e.target === productModal) hideProductModal(); });
+      modalInquireBtn.addEventListener('click', () => {
+        hideProductModal();
+        const select = document.getElementById('product');
+        for (let opt of select.options) {
+          if (opt.value.includes(activeProductTitle.split(' ')[0])) {
+            select.value = opt.value;
+            break;
+          }
+        }
+        document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });
+      });
+
+      // 4. Gallery Data, Filtering & Lightbox
+      const galleryItems = [
+        { category: 'products', title: 'Export-Grade 5kg Coco Peat Blocks', img: 'https://images.unsplash.com/photo-1591857177580-dc82b9ac4e1e?auto=format&fit=crop&w=800&q=80' },
+        { category: 'applications', title: 'Commercial Greenhouse Hydroponics', img: 'https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?auto=format&fit=crop&w=800&q=80' },
+        { category: 'manufacturing', title: 'Natural Sun-Drying & Fiber Processing', img: 'https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=800&q=80' },
+        { category: 'applications', title: 'Healthy Root Aeration in Coir', img: 'https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?auto=format&fit=crop&w=800&q=80' },
+        { category: 'products', title: 'Seedling Propagation & Coir Discs', img: 'https://images.unsplash.com/photo-1523348837708-15d4a09cfac2?auto=format&fit=crop&w=800&q=80' },
+        { category: 'manufacturing', title: 'Sustainable Coconut Groves in Pollachi', img: 'https://images.unsplash.com/photo-1509423350716-97f9360b4e09?auto=format&fit=crop&w=800&q=80' }
+      ];
+
+      const galleryGrid = document.getElementById('gallery-grid');
+      const renderGallery = (filter) => {
+        galleryGrid.innerHTML = '';
+        const filtered = filter === 'all' ? galleryItems : galleryItems.filter(i => i.category === filter);
+        filtered.forEach(item => {
+          const div = document.createElement('div');
+          div.className = 'relative rounded-2xl overflow-hidden aspect-[4/3] cursor-pointer group shadow-sm hover:shadow-xl transition-all';
+          div.innerHTML = `
+            <img src="${item.img}" alt="${item.title}" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" onerror="this.src='https://placehold.co/800x600/5C3D2E/FAF8F5?text=${encodeURIComponent(item.title)}'" />
+            <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent opacity-100 sm:opacity-0 sm:group-hover:opacity-100 transition-opacity flex items-end p-5">
+              <p class="text-white font-heading font-semibold text-base">${item.title}</p>
+            </div>
+          `;
+          div.addEventListener('click', () => openLightbox(item.img, item.title));
+          galleryGrid.appendChild(div);
+        });
+      };
+
+      renderGallery('all');
+
+      document.querySelectorAll('.gallery-filter-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('.gallery-filter-btn').forEach(b => {
+            b.classList.remove('bg-forest', 'text-white');
+            b.classList.add('bg-white', 'text-gray-700');
+          });
+          btn.classList.remove('bg-white', 'text-gray-700');
+          btn.classList.add('bg-forest', 'text-white');
+          renderGallery(btn.dataset.filter);
+        });
+      });
+
+      const lightbox = document.getElementById('lightbox-modal');
+      const openLightbox = (src, caption) => {
+        document.getElementById('lightbox-img').src = src;
+        document.getElementById('lightbox-caption').textContent = caption;
+        lightbox.classList.remove('hidden');
+        lightbox.classList.add('flex');
+      };
+      const closeLightbox = () => {
+        lightbox.classList.add('hidden');
+        lightbox.classList.remove('flex');
+      };
+      document.getElementById('close-lightbox').addEventListener('click', closeLightbox);
+      lightbox.addEventListener('click', (e) => { if (e.target === lightbox) closeLightbox(); });
+
+      // 5. Contact Form Validation & Feedback
+      const contactForm = document.getElementById('contact-form');
+      const formFeedback = document.getElementById('form-feedback');
+
+      contactForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const name = document.getElementById('name').value.trim();
+        const email = document.getElementById('email').value.trim();
+        const message = document.getElementById('message').value.trim();
+        const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+        formFeedback.classList.remove('hidden', 'bg-red-50', 'text-red-700', 'border-red-200', 'bg-green-50', 'text-forest', 'border-green-200');
+
+        if (!name || !emailRegex.test(email) || !message) {
+          formFeedback.textContent = 'Please complete all required fields with a valid business email address.';
+          formFeedback.classList.add('bg-red-50', 'text-red-700', 'border', 'border-red-200');
+          return;
+        }
+
+        formFeedback.innerHTML = 'Thank you, <strong>' + name + '</strong>! Your export inquiry has been prepared. You can also reach us directly at <a href="mailto:greenearthcoir@gmail.com" class="underline font-semibold">greenearthcoir@gmail.com</a>.';
+        formFeedback.classList.add('bg-green-50', 'text-forest', 'border', 'border-green-200');
+        contactForm.reset();
+      });
+    });
+  </script>
+</body>
+</html>
